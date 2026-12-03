@@ -35,7 +35,7 @@ unset env_file
 #: }}}
 
 #: Aliases {{{
-alias e='nvim'
+alias e=$EDITOR
 alias g='git'
 alias ls='ls --color=auto'
 alias lt='eza --tree'
