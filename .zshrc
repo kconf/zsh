@@ -36,6 +36,8 @@ unset env_file
 
 #: Aliases {{{
 alias e=$EDITOR
+alias ec='emacsclient -t -a ""'
+alias ecg='emacsclient -c -n -a ""'
 alias g='git'
 alias ls='ls --color=auto'
 alias lt='eza --tree'
